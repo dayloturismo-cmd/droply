@@ -6,8 +6,8 @@
 <nav><a href="index.html">Home</a><a href="features.html">Features</a><a href="how-it-works.html">How it works</a><a href="download.html">Download</a><a href="faq.html">FAQ</a><a href="support.html">Support</a></nav></div></header>
 <main>
 <h1>Privacy Policy</h1>
-<p><strong>Effective date:</strong> 23 December 2026</p>
-<p class="resumen"><strong>Resumen en español:</strong> Tus vídeos, fotos y textos se quedan en tu ordenador hasta que se publican, y van directamente a la red social que elijas. Tus accesos se guardan cifrados en Windows. Nuestro pequeño servidor solo interviene para conectar tu cuenta de TikTok, renovar el acceso y retirarlo; no guarda tus datos. No vendemos datos ni usamos publicidad. Puedes desconectar tus cuentas y pedir el borrado cuando quieras.</p>
+<p><strong>Effective date:</strong> 24 December 2026</p>
+<p class="resumen"><strong>Resumen en español:</strong> Tus vídeos, fotos y textos se quedan en tu ordenador y van directamente a la red social que elijas. En Facebook y YouTube, lo programado se sube antes y la red lo publica a su hora. Tus accesos se guardan cifrados en Windows. Nuestro pequeño servidor solo interviene para conectar tus cuentas y renovar o retirar el acceso; no guarda tus datos. Droply usa los servicios de la API de YouTube. No vendemos datos ni usamos publicidad. Puedes desconectar tus cuentas y pedir el borrado cuando quieras.</p>
 <p>This Privacy Policy explains what personal data Droply handles, why, for how long and what rights you have. It covers the Droply desktop application for Windows, the Droply connection server and this website (together, the "Service").</p>
 
 <h2>1. Who is responsible for your data</h2>
@@ -15,9 +15,10 @@
 
 <h2>2. The data we handle</h2>
 <ul>
-<li><strong>Your content:</strong> the photos, videos, captions, hashtags and covers in the folders you select. They stay on your computer until they are published.</li>
+<li><strong>Your content:</strong> the photos, videos, captions, hashtags and covers in the folders you select. They stay on your computer until they are sent to the network you chose. Posts scheduled on Facebook and YouTube are uploaded in advance and stay unpublished on that network until their time.</li>
 <li><strong>TikTok account data:</strong> see section 3.</li>
-<li><strong>Instagram and Facebook account data:</strong> the access token, the identifier and the name of the professional account or Page you connect.</li>
+<li><strong>YouTube channel data:</strong> see section 4.</li>
+<li><strong>Instagram and Facebook account data:</strong> the access token, the identifier and the name of the professional account or Page you connect, and the figures of your recent posts (such as views, reach, likes, comments, shares and saves) to show you your statistics.</li>
 <li><strong>Settings and history:</strong> the folders you add, your schedule, the options chosen for each post, and the result, date and link of each publication.</li>
 <li><strong>Technical data:</strong> when the app contacts our connection server, or you visit this website, the hosting provider processes your IP address and basic request data to deliver the response and keep the service secure.</li>
 <li><strong>Support messages:</strong> your email address and whatever you choose to tell us when you write to us.</li>
@@ -33,16 +34,29 @@
 </ul>
 <p>Droply also receives an access token, a refresh token and their expiry date, and checks the processing status of the videos it sends. Droply does not read your followers, messages, likes, comments or the rest of your videos. We use TikTok data only to provide the features described here. We do not sell it, use it for advertising or profiling, use it to train artificial intelligence, or combine it with data from other sources.</p>
 
-<h2>4. Where the data is kept</h2>
+<h2>4. YouTube data</h2>
+<p>Droply uses <strong>YouTube API Services</strong>. By connecting a YouTube channel you also agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>, and Google handles your data under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+<p>You log in on Google's website and decide whether to grant one permission, <strong>youtube.force-ssl</strong> ("See, edit, and permanently delete your YouTube videos, ratings, comments and captions"). Google's description is broad; Droply uses it only to:</p>
+<ul>
+<li>read the identifier and name of your channel, to show you which one is connected;</li>
+<li>upload the videos you schedule, with the title, description, visibility, audience (made for kids or not) and publication time you set;</li>
+<li>check whether those videos were processed and published, change their time, or delete a scheduled video when you cancel or change it in Droply;</li>
+<li>post the first comment you write, if you add one;</li>
+<li>read the title, date, views, likes and number of comments of your 50 most recent videos, to show them to you as YouTube gives them.</li>
+</ul>
+<p>Droply also receives an access token and a refresh token. It does not read your watch history, subscriptions or messages, and it does not delete videos that it did not schedule.</p>
+<p>Droply's use of information received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. We do not sell this data, use it for advertising or credit decisions, or use it to train artificial intelligence. Your channel data and videos do not go through our server; only the codes and tokens needed to connect do, as explained in section 5.</p>
+<p>Droply asks YouTube for these figures when you open "Statistics" and does not save them. What it keeps on your computer is the identifier and name of the channel, until you disconnect it, and the history of the posts you made with Droply.</p>
+<h2>5. Where the data is kept</h2>
 <ul>
 <li><strong>Access tokens</strong> are kept in the Windows Credential Manager of your computer, protected by your Windows user account.</li>
-<li><strong>Settings and history</strong> are kept in the application data folder of your Windows user.</li>
-<li><strong>Our connection server</strong> exists because TikTok requires a confidential key that cannot be distributed inside an app. It receives your TikTok authorization code, refresh token or access token only at the moment of connecting, renewing or withdrawing access, passes it to TikTok over an encrypted connection and returns the answer to your computer. It does not store or log these codes and tokens. Your videos, photos and captions never pass through it.</li>
+<li><strong>Settings, history and statistics</strong> are kept in the application data folders of your Windows user.</li>
+<li><strong>Our connection server</strong> exists because TikTok, Meta and Google require a confidential key that cannot be distributed inside an app. It receives your authorization code or token only at the moment of connecting, renewing or withdrawing access, passes it to that network over an encrypted connection and returns the answer to your computer. It does not store or log these codes and tokens. Your videos, photos and captions never pass through it.</li>
 </ul>
 
-<h2>5. Why we use the data and legal basis</h2>
+<h2>6. Why we use the data and legal basis</h2>
 <ul>
-<li><strong>To provide the Service</strong> (connect accounts, schedule and publish): performance of our contract with you.</li>
+<li><strong>To provide the Service</strong> (connect accounts, schedule, publish and show statistics): performance of our contract with you.</li>
 <li><strong>To access your social media accounts:</strong> the authorization you give on each network, which you can withdraw at any time.</li>
 <li><strong>To keep the Service secure and prevent abuse:</strong> our legitimate interest in protecting users and the Service.</li>
 <li><strong>To answer your messages:</strong> your request and our legitimate interest in helping you.</li>
@@ -50,49 +64,51 @@
 </ul>
 <p>We do not make automated decisions that have legal or similar effects on you.</p>
 
-<h2>6. Who receives the data</h2>
+<h2>7. Who receives the data</h2>
 <ul>
-<li><strong>The network you choose:</strong> your content and options are sent from your computer to TikTok (<a href="https://www.tiktok.com/legal/page/global/privacy-policy/en">privacy policy</a>) or to Instagram and Facebook (<a href="https://www.facebook.com/privacy/policy/">Meta privacy policy</a>). They process it as independent controllers.</li>
-<li><strong>ngrok</strong> (<a href="https://ngrok.com/privacy">privacy policy</a>): Instagram has to download the file from an internet address, so Droply opens a temporary link with a secret random address to that single file and closes it after publishing. It is not used for TikTok.</li>
+<li><strong>The network you choose:</strong> your content and options are sent from your computer to TikTok (<a href="https://www.tiktok.com/legal/page/global/privacy-policy/en">privacy policy</a>) to Instagram and Facebook (<a href="https://www.facebook.com/privacy/policy/">Meta privacy policy</a>) or to YouTube (<a href="https://policies.google.com/privacy">Google privacy policy</a>). They process it as independent controllers.</li>
+<li><strong>ngrok</strong> (<a href="https://ngrok.com/privacy">privacy policy</a>): Instagram has to download the file from an internet address, so Droply opens a temporary link with a secret random address to that single file and closes it after publishing. It is not used for the other networks.</li>
 <li><strong>Cloudflare</strong> (<a href="https://www.cloudflare.com/privacypolicy/">privacy policy</a>): hosts our connection server.</li>
 <li><strong>GitHub</strong> (<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">privacy statement</a>): hosts this website and the installer.</li>
-<li><strong>Google</strong>: provides the email service we use for support.</li>
+<li><strong>Google</strong>: besides YouTube, provides the email service we use for support.</li>
 <li><strong>Authorities</strong>, only when the law requires it.</li>
 </ul>
 <p>We never sell or rent personal data.</p>
 
-<h2>7. International transfers</h2>
+<h2>8. International transfers</h2>
 <p>Some of these companies may process data outside the European Economic Area, including in the United States. They describe the safeguards they apply, such as the EU-US Data Privacy Framework or the European Commission's standard contractual clauses, in their own policies.</p>
 
-<h2>8. How long the data is kept</h2>
+<h2>9. How long the data is kept</h2>
 <ul>
 <li><strong>Access tokens:</strong> until you disconnect the account, or until they expire or are withdrawn.</li>
 <li><strong>Settings and history:</strong> on your computer, until you delete them.</li>
+<li><strong>Statistics:</strong> YouTube figures are not saved. For Instagram and Facebook, if you choose to publish your best videos again, Droply keeps their figures on your computer until you disconnect the account.</li>
 <li><strong>Codes and tokens passing through our server:</strong> only for the time needed to answer the request; they are not stored.</li>
 <li><strong>Support messages:</strong> up to 12 months after the matter is closed, unless the law requires longer.</li>
 </ul>
 <p>Content already published stays on the network until you delete it there.</p>
 
-<h2>9. How to disconnect and delete your data</h2>
+<h2>10. How to disconnect and delete your data</h2>
 <ol>
-<li>In Droply, open "Accounts" and press "Disconnect". Droply deletes the access from your computer and, for TikTok, also asks TikTok to withdraw the permission.</li>
-<li>You can also remove Droply from the app permissions in your TikTok or Meta account settings.</li>
-<li>To delete everything else, uninstall Droply and delete the folder <code>%APPDATA%\com.droply.app</code>.</li>
+<li>In Droply, open "Accounts" and press "Disconnect". Droply deletes the access from your computer, removes from the network what was still scheduled there and, for TikTok and YouTube, also asks the network to withdraw the permission. If you have several YouTube channels connected, the permission is withdrawn with the last one.</li>
+<li>You can also remove Droply from the app permissions in your TikTok or Meta account settings and, for YouTube, on the <a href="https://security.google.com/settings/security/permissions">Google security settings page</a>.</li>
+<li>To delete everything else, uninstall Droply and delete the folders <code>%APPDATA%\com.droply.app</code> and <code>%LOCALAPPDATA%\com.droply.app</code>.</li>
 <li>To delete your support messages, write to <a href="mailto:daylo.turismo@gmail.com">daylo.turismo@gmail.com</a>.</li>
 </ol>
+<p>Deleting data in Droply does not delete what TikTok, Meta or YouTube keep, or the content you have already published there.</p>
 
-<h2>10. Security</h2>
-<p>Connections use encryption (HTTPS), TikTok login uses PKCE, tokens are kept in the Windows credential store and our confidential key is kept only on the server. No system is completely secure. If a breach affects your data, we will inform you and the authorities as the law requires.</p>
+<h2>11. Security</h2>
+<p>Connections use encryption (HTTPS), TikTok and YouTube login use PKCE, tokens are kept in the Windows credential store and our confidential keys are kept only on the server. No system is completely secure. If a breach affects your data, we will inform you and the authorities as the law requires.</p>
 
-<h2>11. Your rights</h2>
+<h2>12. Your rights</h2>
 <p>You can ask to access, correct, delete or receive a copy of your personal data, to restrict or object to its use, and to withdraw your consent at any time. Write to <a href="mailto:daylo.turismo@gmail.com">daylo.turismo@gmail.com</a>; we will answer within one month. As most data exists only on your computer, you can view or delete it there yourself. You can also complain to your data protection authority; in Spain, the <a href="https://www.aepd.es/">Agencia Española de Protección de Datos</a>.</p>
 
-<h2>12. Minors</h2>
+<h2>13. Minors</h2>
 <p>Droply is for people aged 18 or over. We do not knowingly handle data from minors. If you believe a minor has given us data, write to us and we will delete it.</p>
 
-<h2>13. Changes to this policy</h2>
+<h2>14. Changes to this policy</h2>
 <p>We will publish any change on this page with a new effective date. If a change is significant, we will announce it in the app or on this website before it applies.</p>
 </main>
 <footer><div class="pie"><span>© 2026 Droply</span><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a><a href="support.html">Support</a><a href="mailto:daylo.turismo@gmail.com">daylo.turismo@gmail.com</a>
-<span>Droply is an independent tool, not affiliated with TikTok, Instagram, Facebook or Meta.</span></div></footer>
+<span>Droply is an independent tool, not affiliated with TikTok, Instagram, Facebook, Meta, YouTube or Google.</span></div></footer>
 </body></html>
